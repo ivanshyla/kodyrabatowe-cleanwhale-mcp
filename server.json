@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pl.cleanwhale.kodyrabatowe/promocodes",
+  "title": "Kody Rabatowe Polska & AI Pricing (CleanWhale)",
+  "description": "Verified Polish promo codes, AI subscription & API credit deals, and live LLM token pricing.",
+  "websiteUrl": "https://kodyrabatowe.cleanwhale.pl/ai",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kodyrabatowe.cleanwhale.pl/api/mcp"
+    }
+  ]
+}
