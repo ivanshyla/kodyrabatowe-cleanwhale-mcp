@@ -4,7 +4,11 @@
   "title": "Kody Rabatowe Polska & AI Pricing (CleanWhale)",
   "description": "Verified Polish promo codes, AI subscription & API credit deals, and live LLM token pricing.",
   "websiteUrl": "https://kodyrabatowe.cleanwhale.pl/ai",
-  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/ivanshyla/kodyrabatowe-cleanwhale-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
