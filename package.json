@@ -1,0 +1,30 @@
+{
+  "name": "kodyrabatowe-cleanwhale-mcp",
+  "version": "1.0.2",
+  "description": "Stdio-to-Streamable-HTTP MCP bridge for the public CleanWhale Kody Rabatowe Polska & AI Pricing MCP server",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "kodyrabatowe-cleanwhale-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ivanshyla/kodyrabatowe-cleanwhale-mcp.git"
+  },
+  "homepage": "https://kodyrabatowe.cleanwhale.pl/ai",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "promocodes",
+    "poland",
+    "ai-pricing",
+    "cleanwhale"
+  ]
+}
